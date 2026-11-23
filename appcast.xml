@@ -7,6 +7,15 @@
         <language>da</language>
         <!-- ITEMS -->
         <item>
+            <title>CoMeet 0.15</title>
+            <pubDate>Mon, 23 Nov 2026 20:49:53 +0100</pubDate>
+            <sparkle:version>15</sparkle:version>
+            <sparkle:shortVersionString>0.15</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<p>Transskriptionen er blevet nemmere at læse.</p><p>• CoMeet læser nu teksten igennem efter mødet, før noterne bliver skrevet. "Øh" og "øhm" forsvinder, ord der bliver gentaget ved en fejl bliver fjernet, og ord, som CoMeet hørte forkert, bliver rettet (fx "intervjuer" → "interviews" og "legemål" → "lejemål"). Det tager et par minutter ekstra.<br>• Alt, hvad en person siger i træk, står nu samlet som ét afsnit.<br>• Klik på en sætning for at høre den. Dobbeltklik for at rette den selv. Retter du et ord, kan CoMeet rette det samme ord resten af mødet og tilføje det til Ordbogen.<br>• "Vis original" viser teksten, som den var før rettelserne.<br>• Ældre møder: tryk "Ret åbenlyse fejl" over transskriptionen.</p><p>Rettelse af forkert hørte ord kræver macOS 27. På macOS 26 fjernes kun "øh" og gentagelser.</p>]]></description>
+            <enclosure url="https://github.com/frederikroemming09/CoMeet-releases/releases/download/v0.15/CoMeet.zip" sparkle:edSignature="LeR0VwFVE+Q3DvwgF2lg/7eV8k/R6U4A6IBs3UZqPrk1BL73j27MjmeRRXhqTut8G9DJKnJ6dhSbZ/Kv6nUaDQ==" length="19931073" type="application/octet-stream"/>
+        </item>
+        <item>
             <title>CoMeet 0.14</title>
             <pubDate>Mon, 16 Nov 2026 18:44:38 +0100</pubDate>
             <sparkle:version>14</sparkle:version>
