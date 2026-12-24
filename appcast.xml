@@ -7,6 +7,15 @@
         <language>da</language>
         <!-- ITEMS -->
         <item>
+            <title>CoMeet 0.16</title>
+            <pubDate>Thu, 24 Dec 2026 07:59:07 +0100</pubDate>
+            <sparkle:version>16</sparkle:version>
+            <sparkle:shortVersionString>0.16</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<p>CoMeet er blevet bedre til at høre stille mikrofoner, lange pauser og møder på både dansk og engelsk. Optagelser gemmes mere sikkert, og du kan højreklikke på et møde og vælge "Transskribér igen".</p>]]></description>
+            <enclosure url="https://github.com/frederikroemming09/CoMeet-releases/releases/download/v0.16/CoMeet.zip" sparkle:edSignature="DrwZnCPYj5V7m21hq48O9ztPFRmgfx9ZWMXxz62DbpU49HkO9Nau21m5X2j7tEcwSpilf8+T+l6DUnwXa0WiDQ==" length="20115777" type="application/octet-stream"/>
+        </item>
+        <item>
             <title>CoMeet 0.15</title>
             <pubDate>Mon, 23 Nov 2026 20:49:53 +0100</pubDate>
             <sparkle:version>15</sparkle:version>
