@@ -7,6 +7,15 @@
         <language>da</language>
         <!-- ITEMS -->
         <item>
+            <title>CoMeet 0.17</title>
+            <pubDate>Thu, 24 Dec 2026 09:06:21 +0100</pubDate>
+            <sparkle:version>17</sparkle:version>
+            <sparkle:shortVersionString>0.17</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<p>Noterne finder nu langt flere to-dos og beslutninger i lange møder. Du kan optage næste møde med det samme, og optagelsen fortsætter, selv om du slår din mikrofon fra.</p>]]></description>
+            <enclosure url="https://github.com/frederikroemming09/CoMeet-releases/releases/download/v0.17/CoMeet.zip" sparkle:edSignature="bs6lCBGmkAnw2gta5fYOIAHGoiSMZAddrJvOqpErGAnDZnCW6GKNFCBj7ImUq0QS9c3D0LU1jeFkI4D/t/IuDw==" length="20151245" type="application/octet-stream"/>
+        </item>
+        <item>
             <title>CoMeet 0.16</title>
             <pubDate>Thu, 24 Dec 2026 07:59:07 +0100</pubDate>
             <sparkle:version>16</sparkle:version>
