@@ -7,6 +7,15 @@
         <language>da</language>
         <!-- ITEMS -->
         <item>
+            <title>CoMeet 0.18</title>
+            <pubDate>Sat, 26 Dec 2026 19:56:07 +0100</pubDate>
+            <sparkle:version>18</sparkle:version>
+            <sparkle:shortVersionString>0.18</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<p>Dine optagelser er bedre beskyttet: CoMeet beholder den rå lyd, indtil mødet er gemt. To-dos, der ligner hinanden, forsvinder ikke længere så let fra noterne, og navne på talere kommer med, også mens noterne bliver skrevet. Lydfiler bliver importeret helt til slutningen.</p>]]></description>
+            <enclosure url="https://github.com/frederikroemming09/CoMeet-releases/releases/download/v0.18/CoMeet.zip" sparkle:edSignature="BgG7CRoaMR/Cw+zex63+NRCSbYl5VWG45UO7mdJpNkYC8bVMw4SpCi0a1YQb1cITv9sN04U2HzLD02sRVYpBCw==" length="20215611" type="application/octet-stream"/>
+        </item>
+        <item>
             <title>CoMeet 0.17</title>
             <pubDate>Thu, 24 Dec 2026 09:06:21 +0100</pubDate>
             <sparkle:version>17</sparkle:version>
